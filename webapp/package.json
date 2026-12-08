@@ -1,6 +1,6 @@
 {
   "name": "mattermost-rhwp-viewer-webapp",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Mattermost HWP Viewer Webapp",
   "main": "dist/main.js",
   "scripts": {
